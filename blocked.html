@@ -1,0 +1,41 @@
+<!doctype html>
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Site Blocked</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff6b6b;--muted:#9aa4b2}
+    html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#071029 0%,#091427 100%);color:#e6eef6}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:32px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:28px;width:100%;max-width:880px;box-shadow:0 6px 30px rgba(2,6,23,0.6);display:flex;gap:24px;align-items:center}
+    .icon{width:96px;height:96px;border-radius:16px;background:linear-gradient(135deg,var(--accent),#ff8f6b);display:flex;align-items:center;justify-content:center;font-size:44px}
+    .main{flex:1}
+    h1{margin:0 0 8px;font-size:20px}
+    .domain{font-size:18px;font-weight:600;color:#fff;margin-bottom:8px}
+    p.desc{margin:0;color:var(--muted)}
+    .meta{margin-top:14px;color:var(--muted);font-size:13px}
+    .actions{margin-top:18px;display:flex;gap:10px}
+    button{background:#172332;color:#eaf3ff;border:0;padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+    .btn-allow{background:var(--accent);box-shadow:0 6px 18px rgba(255,107,107,0.18)}
+    .btn-secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    a.link{color:#9dd3ff;text-decoration:none;margin-left:8px}
+    @media(max-width:560px){.card{flex-direction:column;align-items:stretch}.icon{width:72px;height:72px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="icon">🔒</div>
+      <div class="main">
+        <h1>Access to this site has been blocked</h1>
+        <div class="domain" id="domain">Loading...</div>
+        <p class="desc">This site is blocked by the configured blacklist.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="blocked.js"></script>
+</body>
+</html>

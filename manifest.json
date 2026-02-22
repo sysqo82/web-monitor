@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Adult Site Monitor & Blocker",
+  "description": "Monitors visited sites and blocks adult content; configurable blacklist/whitelist.",
+  "version": "0.1.0",
+  "permissions": [
+    "tabs",
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Site Blocker"
+  }
+}

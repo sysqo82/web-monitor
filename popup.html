@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Site Blocker</title>
+  <style>
+    body{font-family: Arial, sans-serif; width:300px; padding:16px}
+    label{display:block; margin:12px 0; font-size:14px}
+    input[type=checkbox]{margin-right:8px}
+    #passwordPrompt{display:none;padding:16px;border:1px solid #ccc;border-radius:4px;margin-top:12px}
+    #passwordPrompt.active{display:block}
+    #passwordPrompt input{padding:8px;font-size:14px;width:100%;box-sizing:border-box;margin:8px 0}
+    #passwordPrompt button{padding:8px;background:#007bff;color:white;border:0;border-radius:4px;cursor:pointer}
+    #passwordPrompt button:hover{background:#0056b3}
+    #passwordError{color:red;font-size:12px;margin-top:8px}
+  </style>
+</head>
+<body>
+  <h3>Site Blocker</h3>
+  <label><input id="enabled" type="checkbox"> Enabled</label>
+
+  <div id="passwordPrompt">
+    <p style="margin:0 0 8px;font-size:13px">Password required:</p>
+    <input id="passwordInput" type="password" placeholder="Enter password">
+    <button id="confirmBtn">Confirm</button>
+    <p id="passwordError"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
